@@ -1,5 +1,40 @@
 # Cubby 바뀐 점 / Changelog / 変更履歴
 
+## 0.1.69 (2026-12-02)
+
+### 한국어
+
+- 원제 칸에 한국어 제목이 들어가던 문제를 고쳤습니다. 원제 칸에는 일본어 원래 이름만 들어갑니다. DLsite에 한국어 제목이 있는 작품은 일본어 페이지에서 원래 이름을 따로 받습니다(예: 제목 "청소부 전설", 원제 "清掃員伝説").
+- 제목 칸의 한국어 제목은 다음 순서로 고릅니다: DLsite 공식 한국어 제목 → 게임 폴더 이름(한국어일 때, "번역:누구"·버전·조작 안내 꼬리는 뗌) → 기계 번역. 사이트 정보 창에 제목을 어디서 얻었는지 보입니다.
+- 기계 번역(DeepL)을 더했습니다. 설정 → "제목 기계 번역(DeepL API 키)"에 키를 넣었을 때만 쓰며, 사이트에서 받은 일본어 작품 제목만 보냅니다(폴더 이름·경로는 보내지 않음). 본제목과 부제(～…～, 【…】 등)를 나눠 번역한 뒤 원래 꼴로 다시 이어 품질을 높였습니다. 번역한 제목은 30일 동안 저장해 둡니다.
+- 지금 제목이 한국어인데 한국어 제목을 얻지 못하면, 제목 칸에 일본어 이름을 내놓지 않습니다.
+- 원제 칸에 한국어 제목이 들어 있는 게임은 사이트 정보 창에서 원제가 처음부터 체크됩니다. 여러 게임을 한꺼번에 바로잡으려면 게임들을 고르고 "사이트 정보 한꺼번에 받기"에서 "원제"를 체크해 적용하세요("빈 칸만"이어도 한국어가 든 원제는 바꿉니다).
+- 번역판 게임 파일의 한국어 제목과 기존 런처의 한국어 원제는 이제 원제로 가져오지 않습니다.
+- 라이브러리 옮기기 zip에는 번역 API 키를 넣지 않습니다.
+- 게임 설정 창을 새로 꾸몄습니다. 정보 수정·화면 맞추기·세이브·치트·플레이 기록 탭으로 나누고, 정보 수정 탭은 왼쪽에 그림(크게 보기·크기·순번·작은 그림 띠·대표로·지우기), 오른쪽에 이름과 값이 나란한 칸, 아래에 늘 보이는 되돌리기·저장 단추를 둡니다. 즐겨찾기·성인용 등은 "아니오/예" 단추로, 진행 상태도 이 창에서 바꿀 수 있습니다. 원제 복사, 실행 파일·작업 폴더 찾아보기를 더했습니다.
+
+### English
+
+- Fixed Korean titles being put into the Original Title field. Original Title now holds only the original (Japanese) name. For DLsite works that have a Korean title, the original name is fetched separately from the Japanese page (e.g. Title "청소부 전설", Original Title "清掃員伝説").
+- The Korean title for the Title field is chosen in this order: the official DLsite Korean title → the game folder name (when it is Korean; translator credits, versions and key hints are removed) → machine translation. The site info dialog shows where the title came from.
+- Added machine translation (DeepL). It is used only after you enter a key in Settings → "Title machine translation (DeepL API key)", and only the Japanese work title received from the site is sent (never folder names or paths). The main title and subtitle (～…～, 【…】, etc.) are translated separately and joined back in the original shape for better quality. Translated titles are cached for 30 days.
+- If the current title is Korean and no Korean title is found, the Japanese name is no longer offered for the Title field.
+- Games whose Original Title holds a Korean title get Original Title pre-checked in the site info dialog. To fix many games at once, select them, open "Fetch site info for selected" and check "Original Title" (Korean original titles are replaced even with "empty fields only").
+- Korean titles from translated game files and Korean original titles from the old launcher are no longer imported as Original Title.
+- The library transfer zip no longer contains the translation API key.
+- Redesigned the game settings window. It is split into tabs (Edit info, Display fit, Saves, Cheats, Play history). The Edit info tab shows images on the left (large preview with size and position, thumbnail strip, set as main, remove), label-and-value rows on the right, and Revert/Save buttons that always stay visible at the bottom. Favorite, adult and similar options are No/Yes buttons, and play status can be changed here too. Added copying the original title and browse buttons for the executable and working folder.
+
+### 日本語
+
+- 原題欄に韓国語タイトルが入る問題を修正しました。原題欄には日本語の元の名前だけが入ります。DLsite に韓国語タイトルがある作品は、日本語ページから元の名前を別に取得します(例: タイトル「청소부 전설」、原題「清掃員伝説」)。
+- タイトル欄の韓国語タイトルは次の順で選びます: DLsite 公式の韓国語タイトル → ゲームフォルダー名(韓国語のとき。翻訳者表記・バージョン・操作説明は取り除く) → 機械翻訳。サイト情報の画面にタイトルの出どころを表示します。
+- 機械翻訳(DeepL)を追加しました。設定 →「タイトル機械翻訳(DeepL API キー)」にキーを入れたときだけ使い、サイトから受け取った日本語の作品タイトルだけを送ります(フォルダー名・パスは送りません)。本題と副題(～…～、【…】など)を分けて翻訳し、元の形につなぎ直して品質を上げました。翻訳したタイトルは 30 日間保存します。
+- 今のタイトルが韓国語で韓国語タイトルが見つからないときは、タイトル欄に日本語名を出しません。
+- 原題欄に韓国語タイトルが入っているゲームは、サイト情報の画面で原題が最初からチェックされます。まとめて直すには、ゲームを選んで「サイト情報をまとめて取得」で「原題」をチェックして適用してください(「空欄のみ」でも韓国語の原題は置き換えます)。
+- 翻訳版ゲームファイルの韓国語タイトルと、既存ランチャーの韓国語の原題は、原題として取り込まなくなりました。
+- ライブラリ移動用 zip に翻訳 API キーを入れなくなりました。
+- ゲーム設定の画面を作り直しました。情報の編集・画面合わせ・セーブ・チート・プレイ記録のタブに分け、情報の編集タブは左に画像(大きく表示・サイズ・順番・サムネイル帯・代表にする・削除)、右に項目名と値が並ぶ欄、下に常に見える「元に戻す」「保存」ボタンを置きます。お気に入り・成人向けなどは「いいえ/はい」ボタンで、進行状況もこの画面で変えられます。原題のコピー、実行ファイル・作業フォルダーの参照を追加しました。
+
 ## 0.1.68 (2026-12-01)
 
 ### 한국어
